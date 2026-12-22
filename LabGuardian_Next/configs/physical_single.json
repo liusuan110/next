@@ -1,0 +1,11 @@
+{
+  "agent_architecture": "tool_loop_v1",
+  "input_profile": "physical_single_v1",
+  "mode": "fixed",
+  "fixed_review_view": "v01",
+  "instance_opening": true,
+  "opening_contacts": true,
+  "assume_board_inserted": false,
+  "review_interface": "pixel",
+  "max_tool_steps": 24
+}

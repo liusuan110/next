@@ -1,0 +1,18 @@
+{
+  "agent_architecture": "tool_loop_v1",
+  "mode": "active",
+  "instance_opening": true,
+  "opening_contacts": true,
+  "identity_repair": true,
+  "recovery_policy": "evidence_v2",
+  "review_interface": "som",
+  "assume_board_inserted": true,
+  "sequential_review": true,
+  "max_tool_steps": 24,
+  "max_review_attempts": 30,
+  "passive_review": "blind_active",
+  "global_review": true,
+  "evidence_hypotheses": true,
+  "evidence_graph": true,
+  "terminal_review": true
+}

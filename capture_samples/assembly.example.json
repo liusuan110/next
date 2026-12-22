@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "assembly_id": "example_001",
+  "state_id": "state_01",
+  "board_profile": "example-board",
+  "partition": "development",
+  "views": [
+    {
+      "view_id": "overhead",
+      "image": "images/overhead.png",
+      "camera_calibration": "calibration/overhead.json",
+      "sha256": null
+    },
+    {
+      "view_id": "oblique_left",
+      "image": "images/oblique_left.png",
+      "camera_calibration": "calibration/oblique_left.json",
+      "sha256": null
+    },
+    {
+      "view_id": "oblique_right",
+      "image": "images/oblique_right.png",
+      "camera_calibration": "calibration/oblique_right.json",
+      "sha256": null
+    }
+  ],
+  "annotation_status": "awaiting_verification",
+  "reference_location": "reference/state_01.json"
+}

@@ -1,0 +1,7 @@
+Recover the complete actual breadboard assembly from the same three full board images.
+Respond with a complete final inventory of components, probes and wires and their actual physical pin contacts.
+Use the public category catalog and supplied external identities. These identities are given, but their board-side
+contacts require visual evidence. Preserve real miswirings. Use unknown with empty hole/external for an uncertain
+contact; include every catalog pin. Follow the perspective rulers and compare views. This is your one opportunity
+to finish the whole board. Return a finish action, the complete scene, and a brief inventory_review. The three
+full image slots are obs_01, obs_02 and obs_03. No intended circuit or additional observation will be supplied.
